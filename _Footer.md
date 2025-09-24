@@ -114,3 +114,47 @@ Basicamente, é uma CPU moderna que faz tudo: joga, trabalha e ainda traz IA na 
 * Se você quer **trabalhar pesado**, mais núcleos = melhor.
 * Se quer algo **equilibrado**, pega intermediários tipo Ryzen 5 / i5 da nova geração.
 
+
+Componentes da PLACA-A
+Socket
+VRM
+PWM-Fans / Fan do cooler
+RAM DDR5
+Conector CPU (8 pinos)
+Debug LED
+ATX Conector da Fonte (16 pinos)
+Conector SATA
+Painel Frontal
+USB
+Conector USB 2.0
+Conector Áudio
+PCI x1 / Rede
+Bateria
+PCI 16x / Placa de Vídeo
+SSD
+**SYS Fan
+
+
+Componentes da PLACA-X
+Conector CPU (8 pinos)
+VRM
+Socket
+PWM / Fans
+ARGB 5V (3 pinos)
+Debug LED
+Conector da Fonte (16 pinos)
+USB-C
+USB 3.x
+CHA Fans
+Conector SATA
+Conector do Painel
+USB
+Áudio do Painel
+SSD M.2 NVMe
+Conector da Placa de Vídeo
+Conector de Rede PCI x1
+Conector da Placa de Vídeo / Rede PCI x4
+Bateria
+RAM DDR5
+LED
+
