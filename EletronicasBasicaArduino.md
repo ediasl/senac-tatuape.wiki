@@ -1,5 +1,5 @@
 
-## 🔥 O que é Arduino?
+## O que é Arduino?
 
 O **Arduino** é uma plataforma de prototipagem eletrônica **open source** (código aberto), criada para facilitar o aprendizado e a criação de projetos envolvendo **eletrônica e programação**.
 
@@ -17,11 +17,11 @@ Com Arduino é possível criar projetos como:
 
 ---
 
-## 🧠 Como o Arduino funciona?
+##  Como o Arduino funciona?
 
 O Arduino funciona através de uma placa eletrônica que possui um **microcontrolador**, que é como se fosse o “cérebro” do projeto.
 
-📌 Exemplo de microcontrolador comum: **ATmega328** (Arduino UNO).
+Exemplo de microcontrolador comum: **ATmega328** (Arduino UNO).
 
 Esse microcontrolador executa comandos que você programa e controla os componentes conectados na placa.
 
@@ -29,7 +29,7 @@ A programação é feita pelo computador via **USB**, usando a **Arduino IDE**, 
 
 ---
 
-## 🌍 Principais áreas de uso do Arduino
+##  Principais áreas de uso do Arduino
 
 O Arduino pode ser utilizado em várias áreas importantes:
 
@@ -41,7 +41,7 @@ O Arduino pode ser utilizado em várias áreas importantes:
 
 ---
 
-# 📝 Comentários no Arduino
+# Comentários no Arduino
 
 Os **comentários** servem para explicar o código, porém **não são executados** pelo Arduino.
 
@@ -49,7 +49,7 @@ Eles ajudam muito na organização e também facilitam o entendimento para outra
 
 ---
 
-## 📌 Tipos de comentários no Arduino
+##  Tipos de comentários no Arduino
 
 ### ✅ 1. Comentário de Cabeçalho (Documentação)
 
@@ -65,7 +65,7 @@ Usado para descrever o projeto no início do código:
 
 ---
 
-### ✅ 2. Comentário em Bloco
+###  2. Comentário em Bloco
 
 Usado para várias linhas:
 
@@ -79,7 +79,7 @@ Usado para várias linhas:
 
 ---
 
-### ✅ 3. Comentário em Linha
+### 3. Comentário em Linha
 
 Usado para explicar uma linha específica:
 
@@ -89,7 +89,7 @@ Usado para explicar uma linha específica:
 
 ---
 
-## ⭐ Boas práticas com comentários
+##  Boas práticas com comentários
 
 ✔ Explique o **porquê** do código e não só o que ele faz
 ✔ Seja direto e objetivo
@@ -104,7 +104,7 @@ x = 1; // x é igual a 1
 
 ---
 
-# 💡 Projeto Inicial: Piscar LED (Blink)
+# Projeto Inicial: Piscar LED (Blink)
 
 📌 Esse é o projeto mais usado para iniciantes porque ensina como controlar uma saída digital.
 
@@ -114,9 +114,9 @@ Acender e apagar um LED conectado ao pino digital **13**.
 
 ---
 
-# ⚙️ Principais comandos usados no Arduino
+#  Principais comandos usados no Arduino
 
-## 🔧 `pinMode()`
+##  `pinMode()`
 
 Exemplo:
 
@@ -124,7 +124,7 @@ Exemplo:
 pinMode(13, OUTPUT);
 ```
 
-📌 Função: define se o pino será:
+ Função: define se o pino será:
 
 * `INPUT` (entrada)
 * `OUTPUT` (saída)
@@ -133,7 +133,7 @@ pinMode(13, OUTPUT);
 
 ---
 
-## 🔧 `digitalWrite()`
+##  `digitalWrite()`
 
 Exemplo:
 
@@ -146,11 +146,11 @@ digitalWrite(13, HIGH);
 * `HIGH` = ligado (5V)
 * `LOW` = desligado (0V)
 
-⚠️ Sempre escreva `HIGH` e `LOW` com letras maiúsculas.
+Sempre escreva `HIGH` e `LOW` com letras maiúsculas.
 
 ---
 
-## ⏳ `delay()`
+##  `delay()`
 
 Exemplo:
 
@@ -172,7 +172,7 @@ delay(1000);
 
 ## `setup()`
 
-📌 Executa **uma única vez** quando o Arduino liga.
+ Executa **uma única vez** quando o Arduino liga.
 
 Geralmente usada para:
 
@@ -190,7 +190,7 @@ Tudo dentro do `loop()` será repetido enquanto o Arduino estiver ligado.
 
 ---
 
-# ✅ Código Completo: LED Piscando
+# Código Completo: LED Piscando
 
 ```cpp
 /**
@@ -213,9 +213,9 @@ void loop() {
 
 ---
 
-# 🔌 Esquema do Circuito (LED no pino 13)
+#  Esquema do Circuito (LED no pino 13)
 
-📌 Exemplo básico de ligação:
+ Exemplo básico de ligação:
 
 ```
 [Arduino UNO]
@@ -223,11 +223,11 @@ void loop() {
    |--- Pino 13 ---|>--- LED --- Resistor 220Ω --- GND
 ```
 
-⚠️ O resistor (220Ω) é importante para evitar que o LED queime.
+ O resistor (220Ω) é importante para evitar que o LED queime.
 
 ---
 
-# 📌 Resumo rápido dos comandos
+#  Resumo rápido dos comandos
 
 | Comando          | Para que serve                      |
 | ---------------- | ----------------------------------- |
@@ -239,9 +239,9 @@ void loop() {
 
 ---
 
-# 🚦 DESAFIO: SEMÁFORO COM ARDUINO
+#  DESAFIO: SEMÁFORO COM ARDUINO
 
-## 🎯 Objetivo
+## Objetivo
 
 Criar um semáforo com 3 LEDs:
 
@@ -251,7 +251,7 @@ Criar um semáforo com 3 LEDs:
 
 ---
 
-## 🧠 Como funciona o semáforo?
+##  Como funciona o semáforo?
 
 * Verde ligado por alguns segundos
 * Amarelo ligado por alguns segundos
@@ -260,7 +260,7 @@ Criar um semáforo com 3 LEDs:
 
 ---
 
-## 🔥 Código completo do Semáforo
+##  Código completo do Semáforo
 
 📌 Exemplo usando:
 
@@ -308,7 +308,7 @@ void loop() {
 
 ---
 
-# 📌 Explicação rápida do Semáforo
+#  Explicação rápida do Semáforo
 
 * `pinMode()` define os pinos como saída
 * `digitalWrite()` liga ou desliga o LED
@@ -318,7 +318,7 @@ void loop() {
 
 ---
 
-# ⚠️ Observações importantes
+#  Observações importantes
 
 ✅ Sempre coloque `;` no final das linhas
 ✅ Sempre use `HIGH` e `LOW` corretamente
@@ -328,7 +328,7 @@ void loop() {
 
 ---
 
-# 📌 Conclusão
+#  Conclusão
 
 O Arduino é uma excelente ferramenta para aprender e desenvolver projetos de eletrônica e programação, podendo ser aplicado em automação, robótica, IoT e educação.
 
